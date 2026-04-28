@@ -1,0 +1,27 @@
+1. What is the event source in this lab?
+
+=> watcher.py service
+
+2. What is the event router?
+
+=>event_router.py service
+
+3. What are the event destinations?
+1-image-resizer function
+2-notifier function
+
+4. Why is this pipeline loosely coupled?
+
+Because components communicate through Redis not direct calls so changes in one component dont directly affect others.
+
+5. What happened after restarting the image-resizer container?
+
+The first request after restarting took longer time than other requests.
+
+6. How is this similar to serverless cold start?
+
+In serverless platforms functions take longer to respond when they are started after being idle. Similarly, restarting the container simulates this delay.
+
+7. How could this pipeline be extended?
+
+I think by Integrating an AI model for image classification
